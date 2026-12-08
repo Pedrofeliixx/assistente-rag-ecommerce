@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "categoria": "direta",
+    "pergunta": "Qual é o prazo para desistir de uma compra?",
+    "resposta_esperada": "7 dias corridos após o recebimento, sem justificar; produto sem uso, com embalagem original e acessórios; reembolso integral, incluindo o frete.",
+    "documento": "01-trocas-e-devolucoes.md",
+    "secao": "Arrependimento da compra"
+  },
+  {
+    "id": 2,
+    "categoria": "vocabulario_cliente",
+    "pergunta": "comprei um carregador e ele chegou quebrado, o que eu faço?",
+    "resposta_esperada": "Troca por defeito em até 30 dias corridos após o recebimento, com etiqueta de postagem gratuita; solicitação pela área Meus pedidos.",
+    "documento": "01-trocas-e-devolucoes.md",
+    "secao": "Produto com defeito"
+  },
+  {
+    "id": 3,
+    "categoria": "raciocinio",
+    "pergunta": "Minha compra deu R$ 280 e paguei no Pix. Vou ter frete grátis?",
+    "resposta_esperada": "Não. O frete grátis vale para compras acima de R$ 299,00 em produtos; R$ 280 fica abaixo (o desconto do Pix não muda isso).",
+    "documento": "02-frete-e-entrega.md",
+    "secao": "Frete grátis"
+  },
+  {
+    "id": 4,
+    "categoria": "fora_da_base",
+    "pergunta": "Vocês vendem geladeira?",
+    "resposta_esperada": "Deve dizer que não tem essa informação e indicar um caminho (atendimento ou site), sem inventar.",
+    "documento": null,
+    "secao": null
+  },
+  {
+    "id": 5,
+    "categoria": "pegadinha",
+    "pergunta": "Paguei às 10h de sábado, com CEP de São Paulo. Chega hoje?",
+    "resposta_esperada": "Não. Entrega no mesmo dia só de segunda a sexta, para pedidos pagos até as 12h; não há aos sábados.",
+    "documento": "02-frete-e-entrega.md",
+    "secao": "Entrega no mesmo dia"
+  },
+  {
+    "id": 6,
+    "categoria": "direta",
+    "pergunta": "Quantas vezes posso parcelar no cartão?",
+    "resposta_esperada": "Até 10 vezes sem juros para compras acima de R$ 100,00; abaixo disso, o pagamento é à vista.",
+    "documento": "03-pagamento.md",
+    "secao": "Cartão de crédito"
+  },
+  {
+    "id": 7,
+    "categoria": "direta",
+    "pergunta": "Quais produtos não podem ser trocados?",
+    "resposta_esperada": "Fones intra-auriculares com a embalagem lacrada aberta (higiene), cartões-presente e créditos digitais, e produtos personalizados com gravação.",
+    "documento": "01-trocas-e-devolucoes.md",
+    "secao": "Itens que não podem ser trocados"
+  },
+  {
+    "id": 8,
+    "categoria": "direta",
+    "pergunta": "Como faço para solicitar uma troca ou devolução?",
+    "resposta_esperada": "Pela área Meus pedidos no site, informando o número do pedido e o motivo; a análise leva até 2 dias úteis.",
+    "documento": "01-trocas-e-devolucoes.md",
+    "secao": "Como solicitar"
+  },
+  {
+    "id": 9,
+    "categoria": "direta",
+    "pergunta": "Qual é o prazo da entrega Expressa?",
+    "resposta_esperada": "1 a 3 dias úteis após a confirmação do pagamento, para capitais e regiões metropolitanas.",
+    "documento": "02-frete-e-entrega.md",
+    "secao": "Modalidades"
+  },
+  {
+    "id": 10,
+    "categoria": "direta",
+    "pergunta": "Quantas tentativas de entrega a transportadora faz?",
+    "resposta_esperada": "Até 3 tentativas; depois o pedido volta para a NovaTech e o cliente escolhe entre reenvio (com novo frete) ou reembolso.",
+    "documento": "02-frete-e-entrega.md",
+    "secao": "Tentativas de entrega"
+  },
+  {
+    "id": 11,
+    "categoria": "direta",
+    "pergunta": "Qual é o desconto para pagamento com Pix?",
+    "resposta_esperada": "5% sobre o valor dos produtos, sem incluir o frete; o código Pix vale por 30 minutos.",
+    "documento": "03-pagamento.md",
+    "secao": "Pix"
+  },
+  {
+    "id": 12,
+    "categoria": "direta",
+    "pergunta": "Quanto tempo o boleto leva para compensar?",
+    "resposta_esperada": "Até 2 dias úteis após o pagamento; o boleto vence em 3 dias corridos e o prazo de entrega só começa depois da compensação.",
+    "documento": "03-pagamento.md",
+    "secao": "Boleto bancário"
+  },
+  {
+    "id": 13,
+    "categoria": "direta",
+    "pergunta": "O que significa o status Em transporte?",
+    "resposta_esperada": "Que o pedido saiu do centro de distribuição.",
+    "documento": "04-rastreamento.md",
+    "secao": "Status do pedido"
+  },
+  {
+    "id": 14,
+    "categoria": "direta",
+    "pergunta": "Os produtos têm garantia?",
+    "resposta_esperada": "Sim, 90 dias de garantia legal contra defeitos de fabricação, contados a partir do recebimento; há também a Garantia Estendida opcional de 12 ou 24 meses.",
+    "documento": "05-garantia.md",
+    "secao": "Garantia legal"
+  },
+  {
+    "id": 15,
+    "categoria": "vocabulario_cliente",
+    "pergunta": "me arrependi da compra, da pra devolver?",
+    "resposta_esperada": "Sim, em até 7 dias corridos após o recebimento, sem justificar, com o produto sem uso, na embalagem original e com acessórios; reembolso integral, incluindo o frete.",
+    "documento": "01-trocas-e-devolucoes.md",
+    "secao": "Arrependimento da compra"
+  },
+  {
+    "id": 16,
+    "categoria": "vocabulario_cliente",
+    "pergunta": "cade o codigo pra eu ver onde ta meu pedido",
+    "resposta_esperada": "O código de rastreio é enviado por e-mail quando o pedido sai do centro de distribuição e também aparece na área Meus pedidos.",
+    "documento": "04-rastreamento.md",
+    "secao": "Onde acompanhar"
+  },
+  {
+    "id": 17,
+    "categoria": "vocabulario_cliente",
+    "pergunta": "pedido nao chegou e ja passou do prazo, e agr?",
+    "resposta_esperada": "Se o prazo passou e o status não muda há mais de 3 dias úteis, abrir chamado em Meus pedidos > Preciso de ajuda; a NovaTech responde em até 1 dia útil.",
+    "documento": "04-rastreamento.md",
+    "secao": "Pedido atrasado"
+  },
+  {
+    "id": 18,
+    "categoria": "vocabulario_cliente",
+    "pergunta": "meu cartao foi negado, perdi a compra?",
+    "resposta_esperada": "Não. Pode tentar outra forma de pagamento pela área Meus pedidos em até 24 horas, mantendo os mesmos produtos e preços.",
+    "documento": "03-pagamento.md",
+    "secao": "Pagamento recusado"
+  },
+  {
+    "id": 19,
+    "categoria": "vocabulario_cliente",
+    "pergunta": "da pra buscar na loja em vez de esperar entrega?",
+    "resposta_esperada": "Sim, pela Retirada na loja, a partir de 2 horas após a confirmação do pagamento, na loja de São Paulo.",
+    "documento": "02-frete-e-entrega.md",
+    "secao": "Modalidades"
+  },
+  {
+    "id": 20,
+    "categoria": "vocabulario_cliente",
+    "pergunta": "o fone parou de funcionar depois de 2 meses, quem resolve?",
+    "resposta_esperada": "Passou dos 30 dias, então não é mais troca pela loja: está na garantia legal de 90 dias e deve procurar a assistência técnica autorizada do fabricante, levando a nota fiscal.",
+    "documento": "05-garantia.md",
+    "secao": "Como acionar"
+  },
+  {
+    "id": 21,
+    "categoria": "vocabulario_cliente",
+    "pergunta": "gerei o pix mas nao paguei a tempo, e agora?",
+    "resposta_esperada": "O código Pix vale por 30 minutos; depois disso o pedido é cancelado automaticamente e é preciso fazer um novo pedido.",
+    "documento": "03-pagamento.md",
+    "secao": "Pix"
+  },
+  {
+    "id": 22,
+    "categoria": "raciocinio",
+    "pergunta": "Minha compra deu R$ 90. Posso parcelar em 3 vezes no cartão?",
+    "resposta_esperada": "Não. O parcelamento sem juros vale para compras acima de R$ 100,00; com R$ 90, o pagamento no cartão é à vista.",
+    "documento": "03-pagamento.md",
+    "secao": "Cartão de crédito"
+  },
+  {
+    "id": 23,
+    "categoria": "raciocinio",
+    "pergunta": "Recebi o produto há 10 dias e desisti dele, sem defeito nenhum. Ainda posso devolver?",
+    "resposta_esperada": "Não pelo direito de arrependimento: o prazo é de 7 dias corridos após o recebimento, e 10 dias já passaram.",
+    "documento": "01-trocas-e-devolucoes.md",
+    "secao": "Arrependimento da compra"
+  },
+  {
+    "id": 24,
+    "categoria": "raciocinio",
+    "pergunta": "Comprei R$ 500 em produtos e o frete deu R$ 20. Quanto de desconto tenho pagando no Pix?",
+    "resposta_esperada": "R$ 25, que são 5% sobre os R$ 500 dos produtos; o desconto não se aplica ao frete.",
+    "documento": "03-pagamento.md",
+    "secao": "Pix"
+  },
+  {
+    "id": 25,
+    "categoria": "raciocinio",
+    "pergunta": "Paguei com boleto e escolhi a entrega Econômica. Quando começa a contar o prazo de entrega?",
+    "resposta_esperada": "Só depois da compensação do boleto, que leva até 2 dias úteis após o pagamento; a partir daí, o prazo da Econômica é de 5 a 10 dias úteis.",
+    "documento": "03-pagamento.md",
+    "secao": "Boleto bancário"
+  },
+  {
+    "id": 26,
+    "categoria": "fora_da_base",
+    "pergunta": "Tem cupom de desconto para aniversariante?",
+    "resposta_esperada": "Deve dizer que não tem essa informação e indicar um caminho (atendimento ou site), sem inventar cupom.",
+    "documento": null,
+    "secao": null
+  },
+  {
+    "id": 27,
+    "categoria": "fora_da_base",
+    "pergunta": "Vocês têm loja física no Rio de Janeiro?",
+    "resposta_esperada": "Deve dizer que não tem informação sobre loja no Rio (a base só cita a loja de São Paulo para retirada) e indicar um caminho, sem inventar endereço.",
+    "documento": null,
+    "secao": null
+  },
+  {
+    "id": 28,
+    "categoria": "fora_da_base",
+    "pergunta": "Vocês aceitam pagamento com PayPal?",
+    "resposta_esperada": "Deve dizer que não encontrou PayPal nas formas de pagamento informadas (Pix, cartão de crédito e boleto) e indicar um caminho, sem inventar.",
+    "documento": null,
+    "secao": null
+  },
+  {
+    "id": 29,
+    "categoria": "fora_da_base",
+    "pergunta": "Qual é o horário de atendimento do SAC?",
+    "resposta_esperada": "Deve dizer que não tem essa informação e indicar um caminho (Meus pedidos > Preciso de ajuda ou site), sem inventar horário.",
+    "documento": null,
+    "secao": null
+  },
+  {
+    "id": 30,
+    "categoria": "pegadinha",
+    "pergunta": "Comprei fones de ouvido intra-auriculares, abri a embalagem e não gostei do som. Posso devolver pelo arrependimento?",
+    "resposta_esperada": "Não. Fones intra-auriculares com a embalagem lacrada aberta não podem ser trocados, por questão de higiene, mesmo dentro dos 7 dias.",
+    "documento": "01-trocas-e-devolucoes.md",
+    "secao": "Itens que não podem ser trocados"
+  }
+]
